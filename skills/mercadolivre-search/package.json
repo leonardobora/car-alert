@@ -1,0 +1,10 @@
+{
+  "name": "mercadolivre-search",
+  "version": "1.0.0",
+  "description": "Mercado Livre car search scraper",
+  "main": "index.js",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12"
+  }
+}

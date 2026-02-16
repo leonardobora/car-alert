@@ -1,0 +1,9 @@
+{
+  "name": "facebook-marketplace-search",
+  "version": "1.0.0",
+  "description": "Facebook Marketplace car search scraper",
+  "main": "index.js",
+  "dependencies": {
+    "puppeteer": "^24.37.3"
+  }
+}
